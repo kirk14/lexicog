@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+groq
+python-dotenv
+pymupdf
+pocket-tts
+scipy
+torch
+numpy
